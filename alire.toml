@@ -1,0 +1,15 @@
+name = "lm75"
+description = ""
+version = "1.0.0"
+
+authors = ["Artem Paraev"]
+maintainers = ["Artem Paraev <artemparaev.dev@gmail.com>"]
+maintainers-logins = ["iharuspex"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+
+[[depends-on]]
+hal = "~0.3 | ^1"
+gnat = ">=11 & <2000"
